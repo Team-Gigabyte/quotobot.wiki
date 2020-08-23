@@ -3,4 +3,4 @@ Welcome to the quotobot wiki!
 - `RandomQuote`, `randomquote`, `RandQuote`, `randquote`: *Prints a random quote*
 - `ping`: *Prints "Pong!"*
 ### Scarlet Pimpernel-specific Commands:
-- `Bibot`, `IntenseLove`, `Contempt`, `PercySmart`, `MoneyNoMatter`, `Brains`, `SPpoem`, `Haters`: *These all return a specific quote from the novel, _The Scarlet Pimpernel_.*
+- `Bibot`, `IntenseLove`, `Contempt`, `PercySmart`, `MoneyNoMatter`, `Brains`, `SPpoem`, `Haters`: *These all return a specific quote from the novel, "The Scarlet Pimpernel".*
