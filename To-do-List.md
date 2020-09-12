@@ -1,6 +1,6 @@
 - [✓] Convert the quotes.json to an SQLite database
 - [✓] Add weather command
-- [ ] Find the means to host the bot (and maybe auto-deploy)
+- [✓] Find the means to host the bot (and maybe auto-deploy)
 - [ ] Make and host a quote REST API that could be used in other bots
 - [ ] Modularize the [command code](https://discordjs.guide/command-handling/#dynamically-reading-command-files)
 - [ ] Handle missing config.json entries and accept more environment variables
