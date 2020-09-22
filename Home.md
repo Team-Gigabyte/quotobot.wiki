@@ -12,3 +12,4 @@ Welcome to the quotobot wiki!
   - `~weather imperial Mexico City`
   - `~weather metric Paris,us` (tells it to get the weather for Paris in the US, not the one in France)
   - You'll need to wait some time between weather queries (at the moment, it's 2 seconds)
+- `help`: Brings up a hyperlink to the commands list
