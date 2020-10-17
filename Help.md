@@ -1,7 +1,7 @@
 # The Official Guide to Quotobot
 ## Use the prefix `~` or mention the bot
 ## List of Commands so far:
-(captitalization doesn't matter)
+(capitalization doesn't matter)
 - `randomquote`, `randquote`, `rquote`, `quote`: Prints a random quote
 - `ping`: Prints "Pong!"
 - `weather`: Gets the weather. All of these commands work, assuming the prefix is `~`:
