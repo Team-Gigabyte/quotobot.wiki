@@ -1,7 +1,4 @@
-Welcome to the quotobot wiki!
-
-***
-
+# The Official Guide to Quotobot
 ## Use the prefix `~` or mention the bot
 ## List of Commands so far:
 (captitalization doesn't matter)
