@@ -19,7 +19,7 @@
   - You'll need to wait some time between League queries (at the moment, it's 5 seconds for our host)
 
 | Region | Equivalent to (the bot doesn't accept these) |
-|--------|---------------|
+|:--------:|---------------|
 | KR     |               |
 | BR1    |               |
 | OCE    | oc1           |
@@ -30,4 +30,4 @@
 | TR     | tr1           |
 | LAN    | la1           |
 | LAS    | la2           |
-- `help`: Brings up a hyperlink to the commands list
+- `help`: Brings up a hyperlink to this commands list
