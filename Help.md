@@ -32,5 +32,6 @@
 | TR     | tr1           |
 | LAN    | la1           |
 | LAS    | la2           |
+| RU | |
 
 - `help`: Brings up a hyperlink to this commands list
