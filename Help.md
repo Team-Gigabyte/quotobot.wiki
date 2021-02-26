@@ -12,7 +12,7 @@
   - `~weather Arlington,va,us` (gets the weather for Arlington in Virginia, not the one in Texas)
   - You'll need to wait some time between weather queries (at the moment, it's 2 seconds for our host)
 - `stock ABCD`, `stocks ABCD`: Pulls up the stock price for whatever stock (in this example, ABCD).
-  - Note that CFD indices (such as `^N225`) aren't supported, and support for crypto prices and other stuff is also not supported but planned for a future release.
+  - Note that non-US stocks and CFD indices (such as `^N225`) aren't supported, and support for crypto prices and other stuff is also not supported but planned for a future release.
   - Clicking the title of the bot's message will take you to Yahoo Finance for that stock.
   - You'll need to wait some time between stock queries (at the moment, it's 2 seconds for our host)
   - The data is not guaranteed to be 100% accurate, so don't trade based on the info the bot returns.
