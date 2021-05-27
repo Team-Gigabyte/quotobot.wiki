@@ -22,10 +22,8 @@
   - `~leaguestats Some1234Summoner` (defaults to NA)
   - `~leaguestats Multiworded+summoner` (looks up `Multiworded summoner`)
   - You'll need to wait some time between League queries (at the moment, it's 5 seconds for our host)
-~~- `spellcheck`: Returns all the spelling mistakes in the text following this command and suggestions for what the correct word may be.
-  - Example, assuming the prefix is `~`: `~spellcheck helo ther, this is realy mispeled.`
-  - There's a limit of 500 characters.
-  - Currently this command only supports English (United States). Leave a GitHub issue if you want to see another language in the future.~~
+
+
 
 | Region | Equivalent to (the bot doesn't accept these) |
 |:--------:|---------------|
@@ -42,3 +40,8 @@
 | RU | |
 
 - `help`: Brings up a hyperlink to this commands list
+
+- ~~`spellcheck`: Returns all the spelling mistakes in the text following this command and suggestions for what the correct word may be.~~
+  - ~~Example, assuming the prefix is `~`: `~spellcheck helo ther, this is realy mispeled.`~~
+  - ~~There's a limit of 500 characters.~~
+  - ~~Currently this command only supports English (United States). Leave a GitHub issue if you want to see another language in the future.~~
